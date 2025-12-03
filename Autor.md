@@ -3,4 +3,4 @@
     E-mail: Gracjan.Jakubowski@zsegw.pl
     Phone: 789-456-123
     School: ZSE, room 201, 2-floor
-    Link RtD:[RTD](https://zse-4tpgj-rtd.readthedocs.io/en/latest/)
+    Link RtD:[text](google)
